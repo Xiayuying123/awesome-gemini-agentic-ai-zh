@@ -80,7 +80,7 @@ def parse_stars_text(s: str) -> int | None:
     if not m:
         return None
     num = float(m.group(1))
-    unit = m.group(2).lower()
+    unit = (m.group(2) or "").lower()
     if unit == "k":
         num *= 1000
     elif unit == "m":
