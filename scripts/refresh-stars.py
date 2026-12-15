@@ -27,7 +27,7 @@ EXCLUDE_DIRS = {".git", ".ai", "node_modules", "_build", ".venv"}
 # 抓 GitHub repo URL：https://github.com/owner/repo
 GITHUB_RE = re.compile(r"https://github\.com/([\w.-]+)/([\w.-]+?)(?:[#?/)\s]|$)")
 # 抓 markdown 內標註的 stars：`| Stars | ★ 12k+ |` 或 inline `★ 12k+`
-STARS_RE = re.compile(r"★\s*([\d.]+)\s*([kKmM]?)\+?")
+STARS_RE = re.compile(r"★\s*([\d.]+)(?:\s*([kKmM])\+?|\+)?\s*")
 
 # 排除的假 / 範本 repo
 PLACEHOLDER_REPOS = {
