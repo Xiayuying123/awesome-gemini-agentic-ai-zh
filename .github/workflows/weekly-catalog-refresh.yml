@@ -125,7 +125,7 @@ jobs:
           git diff -- '*.md' | grep -E '^\+' | grep -vE '^\+\+\+' | sed 's/^+//' | sed -E "s/${STAR_RE}//g" | sort > "$TMP/new" || true
           if ! diff -q "$TMP/old" "$TMP/new" >/dev/null; then
             echo "--- non-★ content changed (star-stripped diff) ---"
-            diff "$TMP/old" "$TMP/new" | head -20
+            diff "$TMP/old" "$TMP/new" | head -20 || true
             fail "diff changed non-★ content (star-stripped line bodies differ)"
           fi
 
