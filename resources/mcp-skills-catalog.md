@@ -10,7 +10,7 @@
 
 - **想找特定工具的 MCP**：直接看下面分類目錄
 - **想看 MCP / Skills / Plugins 是什麼**：先看 [README 三個核心用語](../README.md#-快速開始)，再看 [Stage 5 — Antigravity CLI 生態系](../stages/05-gemini-skills-ecosystem.md)
-- **想看 動手練習 怎麼裝、怎麼測**：看 [Stage 5.2 (MCP)](../stages/05-gemini-skills-ecosystem.md#52--mcpmodel-context-protocol-基礎) 跟 [Stage 5.3 (Skills)](../stages/05-gemini-skills-ecosystem.md#53--skillsclaude-code-的行為層-claude-code-生態最關鍵的一層)
+- **想看 動手練習 怎麼裝、怎麼測**：看 [Stage 5.2 (MCP)](../stages/05-gemini-skills-ecosystem.md#52--mcpmodel-context-protocol-基礎) 跟 [Stage 5.3 (Skills)](../stages/05-gemini-skills-ecosystem.md#53--skillsantigravity-cli-的行為層-antigravity-cli-生態最關鍵的一層)
 
 ### 收錄方向（不是死規則）
 

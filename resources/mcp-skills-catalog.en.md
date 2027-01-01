@@ -10,7 +10,7 @@
 
 - **Looking for a specific tool's MCP**: jump to the relevant section below
 - **Want to know what MCP / Skills / Plugins are**: see [RESOURCES.en.md "Three core terms"](../RESOURCES.en.md#three-core-terms-mcp--skills--plugins) first, then [Stage 5 — Antigravity CLI Ecosystem](../stages/05-gemini-skills-ecosystem.en.md)
-- **Want hands-on exercises (install + test)**: see [Stage 5.2 (MCP)](../stages/05-gemini-skills-ecosystem.en.md#52--mcp-model-context-protocol--foundation) and [Stage 5.3 (Skills)](../stages/05-gemini-skills-ecosystem.en.md#53--skills-claude-codes-behavior-layer--the-most-critical-layer-of-the-claude-code-ecosystem)
+- **Want hands-on exercises (install + test)**: see [Stage 5.2 (MCP)](../stages/05-gemini-skills-ecosystem.en.md#52--mcp-model-context-protocol--foundation) and [Stage 5.3 (Skills)](../stages/05-gemini-skills-ecosystem.en.md#53--skills-antigravity-clis-behavior-layer--the-most-critical-layer-of-the-antigravity-cli-ecosystem)
 
 ### Inclusion direction (not strict rules)
 

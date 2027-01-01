@@ -150,7 +150,7 @@ There are two main implementation paths:
 
 **Which should you choose?** If you need to mix LLM providers (GPT + Claude + Gemini) or embed multi-agent orchestration into another application, choose the framework path. If you are already committed to Antigravity CLI and staying inside the Claude ecosystem, choose the subagent path (much less boilerplate).
 
-See the full comparison table at the [start of Stage 5.5](../stages/05-gemini-skills-ecosystem.en.md#55--subagents-claude-codes-native-multi-agent-mechanism--2025-new-feature); **to jump straight into 15 daily dispatch recipes** → [`subagent-cookbook.en.md`](./subagent-cookbook.en.md) (each includes a scenario + which subagent to use + a copy-paste prompt template).
+See the full comparison table at the [start of Stage 5.5](../stages/05-gemini-skills-ecosystem.en.md#55--subagents-antigravity-clis-native-multi-agent-mechanism--2025-new-feature); **to jump straight into 15 daily dispatch recipes** → [`subagent-cookbook.en.md`](./subagent-cookbook.en.md) (each includes a scenario + which subagent to use + a copy-paste prompt template).
 
 ---
 

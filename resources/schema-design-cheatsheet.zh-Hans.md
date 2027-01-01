@@ -147,4 +147,4 @@ LLM 看到 `success: false` 就知道要处理错误，不会把空数据当答�
 - [Anthropic — Tool Use Guide](https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview) — 官方 schema 规格
 - [OpenAI — Function Calling](https://platform.openai.com/docs/guides/function-calling) — OpenAI 的 schema 规格（跟 Anthropic 略有差异）
 - [Stage 3 — Tool Use & Agent 入门](../stages/03-tool-use-and-hello-agent.md) — 主要动手练习
-- [Stage 5.2 — MCP 基础](../stages/05-gemini-skills-ecosystem.zh-Hans.md#52--mcpmodel-context-protocol-基础) — MCP server 的 tool schema（跟 function calling schema 结构几乎相同）
+- [Stage 5.2 — MCP 基础](../stages/05-gemini-skills-ecosystem.zh-Hans.md#52--mcpmodel-context-protocol基础) — MCP server 的 tool schema（跟 function calling schema 结构几乎相同）

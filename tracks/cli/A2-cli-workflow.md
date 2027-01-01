@@ -7,7 +7,7 @@
 ⏱ **時間估算**：1-2 週（約 8-15 小時）
 
 > 📋 **本章組成**：學習目標 → 進入條件 → 必修閱讀 → 動手練習 → 精選 Projects → 自我檢查
-> 🔑 **關鍵名詞**：見 [`resources/glossary.md` 5](../../resources/glossary.md#5-claude-code-生態)（GEMINI.md / slash command / SKILL.md / plugin / portable prompt）
+> 🔑 **關鍵名詞**：見 [`resources/glossary.md` 5](../../resources/glossary.md#5-antigravity-cli-生態)（GEMINI.md / slash command / SKILL.md / plugin / portable prompt）
 
 裝好 CLI、跑過第一個任務之後，下一個問題：**怎麼讓 CLI 一致地、可重複地、可分享地做事**？這節講 workflow pattern——把「我每次都要重打一遍 prompt」變成「設好一次後 CLI 自己會用對方法」。
 
@@ -31,7 +31,7 @@
 
 1. [**Anthropic — GEMINI.md best practices**](https://docs.anthropic.com/en/docs/claude-code/memory) ⭐
 2. [**Stage 2 — Prompt 設計**](../../stages/02-prompt-engineering.md) — workflow design 跟 prompt design 是同一件事的兩面
-3. [**Stage 5.1 — Antigravity CLI 基礎**](../../stages/05-gemini-skills-ecosystem.md#51--claude-code-基礎) — slash commands 細節
+3. [**Stage 5.1 — Antigravity CLI 基礎**](../../stages/05-gemini-skills-ecosystem.md#51--antigravity-cli-基礎) — slash commands 細節
 4. [**`resources/cli-agents-guide.md`** 「跨 CLI 都通用的 prompt 寫法」](../../resources/cli-agents-guide.md) — portable prompt 原則
 
 ## 🛠 動手練習
@@ -68,7 +68,7 @@ description: Review staged changes for security + style
 - 第二次：你先拆成 5 個 sub-task，逐一給 CLI → 觀察結果差別
 - 學到：CLI 跟你一樣，太大的任務要拆；給太小的任務又會 over-orchestrate
 
-> ⭐ **進階補充：Antigravity CLI 原生 multi-agent 機制**（這 1 句先看就好、不展開）：CLI-7 教的「手動拆 sub-task」其實 Antigravity CLI 有 **Subagent / Agent team / Background agent** 三種原生工具可以自動化。完整 3 種機制 + 動手練習 + 何時不該用（團隊權限、上下文隔離、結果審查流程都要先想好）見 **[Stage 5.5](../../stages/05-gemini-skills-ecosystem.md#55--subagentsclaude-code-原生-multi-agent-機制-2025-新功能)**——在 A2 階段先知道有這層、不需要學細節。
+> ⭐ **進階補充：Antigravity CLI 原生 multi-agent 機制**（這 1 句先看就好、不展開）：CLI-7 教的「手動拆 sub-task」其實 Antigravity CLI 有 **Subagent / Agent team / Background agent** 三種原生工具可以自動化。完整 3 種機制 + 動手練習 + 何時不該用（團隊權限、上下文隔離、結果審查流程都要先想好）見 **[Stage 5.5](../../stages/05-gemini-skills-ecosystem.md#55--subagentsantigravity-cli-原生-multi-agent-機制-2025-新功能)**——在 A2 階段先知道有這層、不需要學細節。
 
 ### 動手練習 CLI-8：Portable prompt
 寫一個 prompt 給 Antigravity CLI 跑成功了。**換到 Codex / OpenCode / Gemini CLI 跑同一個 prompt**——什麼地方需要改？通常會發現：
@@ -86,7 +86,7 @@ description: Review staged changes for security + style
 |---|---|---|---|---|
 | **GEMINI.md 範例庫** | [Anthropic 官方 GEMINI.md 指南](https://docs.claude.com/en/docs/claude-code/memory) | ⭐⭐⭐⭐⭐ | 第一份 GEMINI.md 從這抄結構 | Antigravity CLI repo 自己的 GEMINI.md、官方寫法 |
 | | [obra/superpowers](https://github.com/obra/superpowers) | ⭐⭐⭐⭐ | 看實際在用的 `.claude/` 完整目錄結構 | 不只是 skill collection、也是 GEMINI.md 範本（★ 220k+） |
-| | [mattpocock/skills](https://github.com/mattpocock/skills) | ⭐⭐⭐⭐ | 想看工程師日常用的 skill 庫 | `.claude/` 結構是好參考。**更多 skill 範例見 [Stage 5.3](../../stages/05-gemini-skills-ecosystem.md#53--skillsclaude-code-的行為層-claude-code-生態最關鍵的一層)** |
+| | [mattpocock/skills](https://github.com/mattpocock/skills) | ⭐⭐⭐⭐ | 想看工程師日常用的 skill 庫 | `.claude/` 結構是好參考。**更多 skill 範例見 [Stage 5.3](../../stages/05-gemini-skills-ecosystem.md#53--skillsantigravity-cli-的行為層-antigravity-cli-生態最關鍵的一層)** |
 | **Slash Commands / Custom Prompts** | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ⭐⭐⭐⭐⭐ | 找官方 plugin 範本 | 官方 plugin marketplace、每個 plugin 內的 commands / skills 是 slash command 範例（★ 27k+） |
 | | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | ⭐⭐⭐ | 想逛社群 slash command 範例 | 社群整理的 Antigravity CLI 資源清單 |
 | **Prompt 設計參考** | [f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) | ⭐⭐⭐⭐ | 卡關時找 CLI 通用的 prompt 模式 | ChatGPT 起家、prompt 寫法 90% 在 CLI 上也通（★ 161k+、CC0）。完整 prompt engineering 進階見 [Stage 2 精選 Projects](../../stages/02-prompt-engineering.md#-精選-projects)（DSPy、dair-ai 等） |

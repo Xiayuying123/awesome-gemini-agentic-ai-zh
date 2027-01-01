@@ -78,6 +78,17 @@ PROTECT = {
     "resources/glossary.zh-Hans.md",
 }
 
+# Legitimate mainland phrases that merely CONTAIN a VOCAB key as a
+# substring — masking them before substitution keeps the blanket map
+# from corrupting (or, in --check, false-flagging) correct Chinese.
+# Same hazard the 影片→视频 exclusion above avoids by dropping the pair;
+# here the pair itself is worth keeping, so protect the phrases instead.
+#   命令列表 / 命令列举 / 命令列出 : "command list / list the commands",
+#     not the Taiwan 命令列 (command line). 命令列表 is the one that
+#     actually occurs (stages/05-…zh-Hans.md, "官方完整命令列表") and it
+#     kept this check red from 2026-10 to 2026-12.
+PROTECTED_PHRASES = ("命令列表", "命令列举", "命令列出")
+
 REPO = Path(__file__).resolve().parent.parent
 FENCE_RE = re.compile(r"```.*?```", re.DOTALL)
 INLINE_RE = re.compile(r"`[^`\n]*`")
@@ -94,6 +105,10 @@ def _mask(text: str):
 
     text = FENCE_RE.sub(stash, text)
     text = INLINE_RE.sub(stash, text)
+    for phrase in PROTECTED_PHRASES:
+        if phrase in text:
+            store.append(phrase)
+            text = text.replace(phrase, f"\x00{len(store) - 1}\x00")
     return text, store
 
 
