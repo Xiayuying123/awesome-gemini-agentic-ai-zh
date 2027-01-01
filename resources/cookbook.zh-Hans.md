@@ -242,7 +242,7 @@ Agent 回：Echo: hello world (同时会展示调用工具图标)
 
 ### 进一步
 
-- 查看 [Stage 5.2](../stages/05-gemini-skills-ecosystem.zh-Hans.md#52--mcpmodel-context-protocol-基础) 的 MCP 规范
+- 查看 [Stage 5.2](../stages/05-gemini-skills-ecosystem.zh-Hans.md#52--mcpmodel-context-protocol基础) 的 MCP 规范
 - 查看 [`modelcontextprotocol/servers`](https://github.com/modelcontextprotocol/servers) 官方示例（filesystem、sqlite 等）
 
 ---

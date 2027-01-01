@@ -11,7 +11,7 @@
 **👥 共用 hub**：本 stage 是 Track A（CLI Power User）+ Track B（Agent Builder）两条路径 of the curriculum 的共用中心。
 
 > 📌 **这个 stage 两条轨都用**：
-> - **Track A（CLI Power User）**：A2 用 [5.1（Antigravity CLI 基础）](#51--antigravity-cli-基础)；A3 用 [5.2（MCP）](#52--mcpmodel-context-protocol-基础) + 选择性用到 [5.3（Skills）](#53--skillsantigravity-cli-的行为层) 跟 [5.4（Plugins）](#54--plugins-与打包分发)。读的角度是“**怎么用 Antigravity CLI 把工作做好**”。
+> - **Track A（CLI Power User）**：A2 用 [5.1（Antigravity CLI 基础）](#51--antigravity-cli-基础)；A3 用 [5.2（MCP）](#52--mcpmodel-context-protocol基础) + 选择性用到 [5.3（Skills）](#53--skillsantigravity-cli-的行为层) 跟 [5.4（Plugins）](#54--plugins-与打包分发)。读的角度是“**怎么用 Antigravity CLI 把工作做好**”。
 > - **Track B（Agent Builder）**：把整个 stage 当作“**Antigravity CLI 内部怎么运作**”的深度学习，从 5.1 完整走到 5.4。
 
 > 🗺️ **Antigravity CLI 属于哪种 agent 型态**？→ Type 1（IDE-coupled）+ Type 2（Terminal pair-programmer）。
@@ -73,7 +73,7 @@
 | **L4 Memory / Context** | 跨对话 / 跨 session 记事情 | History / `/clear` / `/memory add` / Project Rules | Context Engineering | [Stage 6](06-memory-rag.zh-Hans.md) |
 | **L3 Control Plane** | tool 执行前/后拦截/校验/阻挡 | **Hooks**（`PreToolUse` / `PostToolUse` / `PreInvocation` 等）| Harness Engineering | [Stage 5.1 hooks 段](#51--antigravity-cli-基础) |
 | **L2 Tool Use** | LLM 调用外部 function 的 protocol | Gemini Tool Use / Function Calling | Tool design | [Stage 3](03-tool-use-and-hello-agent.zh-Hans.md) |
-| **L2.5 Tool Provider** | 把外部 API 包成 tool 给 Layer 2 用 | **MCP servers**（如 Notion / SQLite / Filesystem 等）| Context Engineering + Tool | [Stage 5.2](#52--mcpmodel-context-protocol-基础) |
+| **L2.5 Tool Provider** | 把外部 API 包成 tool 给 Layer 2 用 | **MCP servers**（如 Notion / SQLite / Filesystem 等）| Context Engineering + Tool | [Stage 5.2](#52--mcpmodel-context-protocol基础) |
 | **L1 Foundation** | LLM 本体（system prompt 直接送达这一层）| Gemini API | Prompt Engineering | [Stage 1](01-llm-basics.zh-Hans.md) + [Stage 2](02-prompt-engineering.zh-Hans.md) |
 
 ### 3 工程学 Discipline overlay（核心 insight）

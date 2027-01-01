@@ -150,7 +150,7 @@
 
 **选哪个**：要跨 LLM provider（GPT + Claude + Gemini 混用）或要把 multi-agent 包进别的应用程序 → framework path。已 commit Antigravity CLI、只在 Claude 生态 → subagent path（少很多 boilerplate）。
 
-完整对照表见 [Stage 5.5 开头](../stages/05-gemini-skills-ecosystem.zh-Hans.md#55--subagentsclaude-code-原生-multi-agent-机制-2025-新功能)；**想直接看 15 个 daily dispatch recipe** → [`subagent-cookbook.zh-Hans.md`](./subagent-cookbook.zh-Hans.md)（每个含场景 + 用哪个 subagent + 复制即用的 prompt 模板）。
+完整对照表见 [Stage 5.5 开头](../stages/05-gemini-skills-ecosystem.zh-Hans.md#55--subagentsantigravity-cli-原生多-agent-机制)；**想直接看 15 个 daily dispatch recipe** → [`subagent-cookbook.zh-Hans.md`](./subagent-cookbook.zh-Hans.md)（每个含场景 + 用哪个 subagent + 复制即用的 prompt 模板）。
 
 ---
 

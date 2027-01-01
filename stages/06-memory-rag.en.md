@@ -464,7 +464,7 @@ After learning the three patterns, you do not need to build a memory store from 
 | **Working memory** | Current task context | The LLM context window itself |
 | **Episodic memory** | Specific experiences from past tasks | Reflexion records, prior trajectories |
 | **Semantic memory** | Abstract facts / knowledge | RAG knowledge bases, user profiles, preferences |
-| **Procedural memory** | How to perform actions / skills | Tool definitions, [Skills (Stage 5.3)](05-gemini-skills-ecosystem.md#53--skillsclaude-code-的行為層-claude-code-生態最關鍵的一層) |
+| **Procedural memory** | How to perform actions / skills | Tool definitions, [Skills (Stage 5.3)](05-gemini-skills-ecosystem.md#53--skillsantigravity-cli-的行為層-antigravity-cli-生態最關鍵的一層) |
 
 → **Why it is useful**: the three patterns above (buffer / summary / vector) mostly handle working + episodic memory. Production agents usually need to account for all four layers. CoALA is a practical checklist for spotting which layer your agent is missing.
 
@@ -596,7 +596,7 @@ print(chunks[0])
 > 💡 **Delineation with Stage 3 Reflection**:
 > - To understand "how the reflection loop works and runs in a single turn" → Stage 3 Reflection.
 > - To understand "how reflections accumulate across sessions and agents learn from past lessons" → This section.
-> - To see how reflection is used in production agents (Cursor / Antigravity CLI) → [Stage 5 5.6 Harness Internals](05-gemini-skills-ecosystem.md#56--claude-code-source-解剖reference-harness-implementation-track-b-必看).
+> - To see how reflection is used in production agents (Cursor / Antigravity CLI) → [Stage 5 5.6 Harness Internals](05-gemini-skills-ecosystem.md#56--antigravity-cli-source-解剖reference-harness-implementation-track-b-必看).
 
 ## 🤔 Advanced Reasoning / Reflection — 2024-2026 Trends ⭐ Covers Both Tracks
 

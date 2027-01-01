@@ -7,7 +7,7 @@
 ⏱ **Time estimate**: 1-2 weeks (~8-15 hours)
 
 > 📋 **Chapter structure**: Learning goals → Entry conditions → Required reading → Hands-on exercises → Curated Projects → Self-check
-> 🔑 **Key terms**: see [`resources/glossary.en.md` 5](../../resources/glossary.en.md#5-claude-code-ecosystem) (GEMINI.md / slash command / SKILL.md / plugin / portable prompt)
+> 🔑 **Key terms**: see [`resources/glossary.en.md` 5](../../resources/glossary.en.md#5-antigravity-cli-ecosystem) (GEMINI.md / slash command / SKILL.md / plugin / portable prompt)
 
 After installing a CLI and running first tasks, the next question: **how do I make the CLI consistent, repeatable, shareable?** This stop covers workflow patterns — turning "I retype the same prompt every time" into "set it up once, the CLI does the right thing automatically".
 
@@ -22,7 +22,7 @@ After installing a CLI and running first tasks, the next question: **how do I ma
 
 1. [**Anthropic — GEMINI.md best practices**](https://docs.anthropic.com/en/docs/claude-code/memory) ⭐
 2. [**Stage 2 — Prompt Engineering**](../../stages/02-prompt-engineering.en.md) — workflow design and prompt design are two sides of the same coin
-3. [**Stage 5.1 — Antigravity CLI Basics**](../../stages/05-gemini-skills-ecosystem.en.md#51--claude-code-basics) — slash command details
+3. [**Stage 5.1 — Antigravity CLI Basics**](../../stages/05-gemini-skills-ecosystem.en.md#51--antigravity-cli-basics) — slash command details
 4. [**`resources/cli-agents-guide.en.md`** "Cross-CLI portable prompt patterns"](../../resources/cli-agents-guide.en.md) — portable prompt principles
 
 ## 🛠 Hands-on Exercises
@@ -59,7 +59,7 @@ Give the CLI a complex task ("translate these 50 markdown files to English + add
 - Second time: pre-decompose into 5 sub-tasks, give them one by one → observe the difference
 - Lesson: the CLI is like you — too-big tasks need decomposition; too-small tasks lead to over-orchestration
 
-> ⭐ **Advanced note: Antigravity CLI native multi-agent mechanisms** (read this one sentence for now; no need to expand it in A2): the manual sub-task splitting in CLI-7 can be automated with Antigravity CLI's **Subagent / Agent team / Background agent** mechanisms. The full explanation, exercises, and when-not-to-use guidance (team permissions, context isolation, and result-review flow all matter) are in **[Stage 5.5](../../stages/05-gemini-skills-ecosystem.en.md#55--subagents-claude-codes-native-multi-agent-mechanism--2025-new-feature)**.
+> ⭐ **Advanced note: Antigravity CLI native multi-agent mechanisms** (read this one sentence for now; no need to expand it in A2): the manual sub-task splitting in CLI-7 can be automated with Antigravity CLI's **Subagent / Agent team / Background agent** mechanisms. The full explanation, exercises, and when-not-to-use guidance (team permissions, context isolation, and result-review flow all matter) are in **[Stage 5.5](../../stages/05-gemini-skills-ecosystem.en.md#55--subagents-antigravity-clis-native-multi-agent-mechanism--2025-new-feature)**.
 
 ### Exercise CLI-8: Portable prompt
 Write a prompt that works in Antigravity CLI. **Run the same prompt in Codex / OpenCode / Gemini CLI** — what needs to change? Common discoveries:
@@ -80,7 +80,7 @@ official — Antigravity CLI memory / GEMINI.md authoring docs, including best p
 ★ 178k+ — Not just a skill collection but also a production GEMINI.md template. Read the full `.claude/` structure.
 
 #### [mattpocock/skills](https://github.com/mattpocock/skills) ⭐⭐⭐⭐
-A practitioner's daily skill library. The `.claude/` structure is a great reference. **More skill examples in [Stage 5.3 — Skills](../../stages/05-gemini-skills-ecosystem.en.md#53--skills-claude-codes-behavior-layer--the-most-critical-layer-of-the-claude-code-ecosystem).**
+A practitioner's daily skill library. The `.claude/` structure is a great reference. **More skill examples in [Stage 5.3 — Skills](../../stages/05-gemini-skills-ecosystem.en.md#53--skills-antigravity-clis-behavior-layer--the-most-critical-layer-of-the-antigravity-cli-ecosystem).**
 
 ---
 

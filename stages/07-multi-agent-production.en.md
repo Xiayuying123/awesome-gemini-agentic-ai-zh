@@ -135,7 +135,7 @@ To turn an LLM into a usable agent, you usually run into three layers of enginee
 
 Want to see what a harness running in production looks like? Two references:
 
-- **The entire Antigravity CLI runtime** — is a reference harness implementation. **For a source-reading exercise, see [Stage 5.6](05-gemini-skills-ecosystem.en.md#56--dissecting-claude-code-source-reference-harness-implementation--a-must-read-for-track-b)** (clone `claude-agent-sdk-python` and dissect the main loop + where the first 6 runtime components from the table above live; the 7th, Eval harness, is a plugin, and the 8th, Cost / Latency, is cross-cutting, see the deep-dive below)
+- **The entire Antigravity CLI runtime** — is a reference harness implementation. **For a source-reading exercise, see [Stage 5.6](05-gemini-skills-ecosystem.en.md#56--dissecting-antigravity-cli-source-reference-harness-implementation--a-must-read-for-track-b)** (clone `claude-agent-sdk-python` and dissect the main loop + where the first 6 runtime components from the table above live; the 7th, Eval harness, is a plugin, and the 8th, Cost / Latency, is cross-cutting, see the deep-dive below)
 - **`anthropics/claude-agent-sdk-python`** source — the specific repo used in the exercise above
 
 → The remaining 6 exercises in this stage (multi-agent / eval / observability / SDK / deploy / cost) each cover one facet of the harness. Completing the full stage = assembling a complete mental model of harness engineering.
@@ -284,7 +284,7 @@ Categorized by use case, a single table to get you started with 22 projects. **U
 | | [OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev) | ⭐⭐⭐⭐ | For seeing agent debate / peer-review patterns | Conversational software development where agents debate each other on design / code / test. ★ 33k+, Apache 2.0, has a zh README |
 | | [princeton-nlp/SWE-agent](https://github.com/princeton-nlp/SWE-agent) | ⭐⭐⭐⭐ | To understand why tool design > prompt tuning | The Agent-Computer Interface (ACI) design philosophy, backed by a Princeton paper, a leading method on SWE-Bench. ★ 21k+, MIT |
 
-> 🌳 For **Claude's native subagent mechanism** (multi-agent without a framework), see [Stage 5.5](05-gemini-skills-ecosystem.en.md#55--subagents-claude-codes-native-multi-agent-mechanism--2025-new-feature). This stage focuses on frameworks / production; Stage 5.5 focuses on markdown-based subagent orchestration.
+> 🌳 For **Claude's native subagent mechanism** (multi-agent without a framework), see [Stage 5.5](05-gemini-skills-ecosystem.en.md#55--subagents-antigravity-clis-native-multi-agent-mechanism--2025-new-feature). This stage focuses on frameworks / production; Stage 5.5 focuses on markdown-based subagent orchestration.
 
 ## ✅ Self-Check After Stage 7
 

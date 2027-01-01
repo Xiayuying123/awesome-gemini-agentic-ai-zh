@@ -250,7 +250,7 @@ Anthropic 在 2024 推出的开放协定，让任何 LLM host（Antigravity CLI�
 
 **架构**：server / client 模式——tool server 跑在本地或远端，LLM host 当 client 连接。Server 通过 stdio / SSE / HTTP 三种 transport 之一暴露这些 primitives。
 
-📍 详细：[Stage 5.2](../stages/05-gemini-skills-ecosystem.zh-Hans.md#52--mcpmodel-context-protocol-基础)
+📍 详细：[Stage 5.2](../stages/05-gemini-skills-ecosystem.zh-Hans.md#52--mcpmodel-context-protocol基础)
 
 ### Skills / SKILL.md
 
@@ -258,13 +258,13 @@ Antigravity CLI 的“行为包”。一个 Skill = 一个文件夹，里面有 
 
 **触发机制**（很多人不知道，但很关键）：Antigravity CLI 每次处理你消息**前**，都会扫描所有可用 skill 的 **frontmatter `description` 字段**——如果匹配当前情境，就会自动载入对应的 SKILL.md。**所以 description 写得好不好，直接决定 skill 会不会被触发。** 实务上以 “Use when ...” 开头最有效。
 
-📍 详细：[Stage 5.3](../stages/05-gemini-skills-ecosystem.zh-Hans.md#53--skillsclaude-code-的行为层-claude-code-生态最关键的一层)
+📍 详细：[Stage 5.3](../stages/05-gemini-skills-ecosystem.zh-Hans.md#53--skillsantigravity-cli-的行为层)
 
 ### Plugin / Marketplace
 
 把多个 Skills + slash commands + hooks + MCP 设置打包成一个发布单位。**Marketplace** 就是 plugin 的目录，社群可以 `claude plugin install` 安装别人写好的。
 
-📍 详细：[Stage 5.4](../stages/05-gemini-skills-ecosystem.zh-Hans.md#54--plugins-与-marketplaces)
+📍 详细：[Stage 5.4](../stages/05-gemini-skills-ecosystem.zh-Hans.md#54--plugins-与打包分发)
 
 ### Slash Command
 
@@ -294,7 +294,7 @@ Antigravity CLI 内以 `/` 开头的指令（`/help`、`/compact`、`/plan` 等�
 
 主 Antigravity CLI session 之外，spawn 出来跑特定任务的 agent。有自己的 context window。例如“给我一个 code-reviewer subagent 看看 diff”。
 
-写法：在 `.claude/agents/<name>.md` 放 frontmatter + system prompt + tool whitelist。主 session 用 Task tool invoke（自动 parallel / sequential）。**跟 framework-based multi-agent 对照**：subagent 不需要装 LangGraph / CrewAI 等 framework，直接写 markdown 即可；但绑定 Antigravity CLI runtime。完整教学见 [Stage 5.5](../stages/05-gemini-skills-ecosystem.zh-Hans.md#55--subagentsclaude-code-原生-multi-agent-机制-2025-新功能)；**15 个复制粘贴即用的 dispatch recipe** → [`subagent-cookbook.zh-Hans.md`](./subagent-cookbook.zh-Hans.md)。
+写法：在 `.claude/agents/<name>.md` 放 frontmatter + system prompt + tool whitelist。主 session 用 Task tool invoke（自动 parallel / sequential）。**跟 framework-based multi-agent 对照**：subagent 不需要装 LangGraph / CrewAI 等 framework，直接写 markdown 即可；但绑定 Antigravity CLI runtime。完整教学见 [Stage 5.5](../stages/05-gemini-skills-ecosystem.zh-Hans.md#55--subagentsantigravity-cli-原生多-agent-机制)；**15 个复制粘贴即用的 dispatch recipe** → [`subagent-cookbook.zh-Hans.md`](./subagent-cookbook.zh-Hans.md)。
 
 ---
 
@@ -419,6 +419,6 @@ Google 写的“用户空间 kernel”、拦截 syscall 自己模拟、**不用 
 
 ## 找不到的词？
 
-- 看 [Stage 5.2 — MCP](../stages/05-gemini-skills-ecosystem.zh-Hans.md#52--mcpmodel-context-protocol-基础) / [5.3 — Skills](../stages/05-gemini-skills-ecosystem.zh-Hans.md#53--skillsclaude-code-的行为层-claude-code-生态最关键的一层) / [5.4 — Plugins](../stages/05-gemini-skills-ecosystem.zh-Hans.md#54--plugins-与-marketplaces) 的内文
+- 看 [Stage 5.2 — MCP](../stages/05-gemini-skills-ecosystem.zh-Hans.md#52--mcpmodel-context-protocol基础) / [5.3 — Skills](../stages/05-gemini-skills-ecosystem.zh-Hans.md#53--skillsantigravity-cli-的行为层) / [5.4 — Plugins](../stages/05-gemini-skills-ecosystem.zh-Hans.md#54--plugins-与打包分发) 的内文
 - 看 [Stage 1](../stages/01-llm-basics.zh-Hans.md) / [Stage 6](../stages/06-memory-rag.zh-Hans.md) / [Stage 7](../stages/07-multi-agent-production.zh-Hans.md) / [Stage 8](../stages/08-agent-interfaces.zh-Hans.md) 的延伸阅读清单
 - 找不到的词 → 开 issue 或直接 PR 加进这份小词典

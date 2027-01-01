@@ -136,7 +136,7 @@ You can then use tools like promptfoo for batch testing.
 
 ### Further Reading
 
-- See [Stage 5.3](../stages/05-gemini-skills-ecosystem.en.md#53--skills-claude-codes-behavior-layer--the-most-critical-layer-of-the-claude-code-ecosystem) for a detailed explanation of Skill anatomy.
+- See [Stage 5.3](../stages/05-gemini-skills-ecosystem.en.md#53--skills-antigravity-clis-behavior-layer--the-most-critical-layer-of-the-antigravity-cli-ecosystem) for a detailed explanation of Skill anatomy.
 - Refer to the official skill templates in [`anthropics/skills`](https://github.com/anthropics/skills) (for docx / xlsx / pptx, etc.) for examples.
 - Package multiple skills into a plugin → [Stage 5.4](../stages/05-gemini-skills-ecosystem.en.md#54--plugins--marketplaces)
 

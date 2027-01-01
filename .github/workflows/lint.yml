@@ -53,8 +53,16 @@ jobs:
           BANNED_TW=("使用者" "軟體" "硬體" "資訊" "品質" "資料" "專案" "腳本" "預設" "影片" "演算法" "應用程式" "網路" "連結" "服務" "範例" "範本" "設定" "註解" "終端機" "命令列" "編輯器" "瀏覽器" "客戶端" "伺服器" "倉儲" "必修閱讀" "飛書")
           FOUND=0
           for word in "${BANNED_TW[@]}"; do
+            # 命令列 needs a boundary: 命令列表 / 命令列举 / 命令列出 are correct
+            # mainland Chinese that merely contain it as a substring
+            # (same fix as PROTECTED_PHRASES in scripts/zh-hans-localize.py).
+            if [ "$word" = "命令列" ]; then
+              MATCH=(-P '命令列(?!表|举|出)')
+            else
+              MATCH=(-F "$word")
+            fi
             if grep -rn --include="*.zh-Hans.md" \
-                  -F "$word" . 2>/dev/null \
+                  "${MATCH[@]}" . 2>/dev/null \
                   | grep -v "^./resources/style-guide.zh-Hans.md" \
                   | grep -v "^./resources/glossary.zh-Hans.md" \
                   | grep -v "^./.ai/" \

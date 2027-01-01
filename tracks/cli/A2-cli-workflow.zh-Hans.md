@@ -7,7 +7,7 @@
 ⏱ **时间估算**：1-2 周（约 8-15 小时）
 
 > 📋 **本章组成**：学习目标 → 进入条件 → 必修阅读 → 动手练习 → 精选 Projects → 自我检查
-> 🔑 **关键名词**：见 [`resources/glossary.zh-Hans.md` 5](../../resources/glossary.zh-Hans.md#5-claude-code-生态)（GEMINI.md / slash command / SKILL.md / plugin / portable prompt）
+> 🔑 **关键名词**：见 [`resources/glossary.zh-Hans.md` 5](../../resources/glossary.zh-Hans.md#5-antigravity-cli-生态)（GEMINI.md / slash command / SKILL.md / plugin / portable prompt）
 
 装好 CLI、跑过第一个任务之后，下一个问题：**怎么让 CLI 一致地、可重复地、可分享地做事**？这节讲 workflow pattern——把“我每次都要重打一遍 prompt”变成“设好一次后 CLI 自己会用对方法”。
 
@@ -22,7 +22,7 @@
 
 1. [**Anthropic — GEMINI.md best practices**](https://docs.anthropic.com/en/docs/claude-code/memory) ⭐
 2. [**Stage 2 — Prompt 设计**](../../stages/02-prompt-engineering.zh-Hans.md) — workflow design 跟 prompt design 是同一件事的两面
-3. [**Stage 5.1 — Antigravity CLI 基础**](../../stages/05-gemini-skills-ecosystem.zh-Hans.md#51--claude-code-基础) — slash commands 细节
+3. [**Stage 5.1 — Antigravity CLI 基础**](../../stages/05-gemini-skills-ecosystem.zh-Hans.md#51--antigravity-cli-基础) — slash commands 细节
 4. [**`resources/cli-agents-guide.zh-Hans.md`** “跨 CLI 都通用的 prompt 写法”](../../resources/cli-agents-guide.zh-Hans.md) — portable prompt 原则
 
 ## 🛠 动手练习
@@ -59,7 +59,7 @@ description: Review staged changes for security + style
 - 第二次：你先拆成 5 个 sub-task，逐一给 CLI → 观察结果差别
 - 学到：CLI 跟你一样，太大的任务要拆；给太小的任务又会 over-orchestrate
 
-> ⭐ **进阶补充：Antigravity CLI 原生 multi-agent 机制**（这 1 句先看就好，不展开）：CLI-7 教的“手动拆 sub-task”其实 Antigravity CLI 有 **Subagent / Agent team / Background agent** 三种原生工具可以自动化。完整 3 种机制 + 动手练习 + 何时不该用（团队权限、上下文隔离、结果审查流程都要先想好）见 **[Stage 5.5](../../stages/05-gemini-skills-ecosystem.zh-Hans.md#55--subagentsclaude-code-原生-multi-agent-机制-2025-新功能)**——在 A2 阶段先知道有这层，不需要学细节。
+> ⭐ **进阶补充：Antigravity CLI 原生 multi-agent 机制**（这 1 句先看就好，不展开）：CLI-7 教的“手动拆 sub-task”其实 Antigravity CLI 有 **Subagent / Agent team / Background agent** 三种原生工具可以自动化。完整 3 种机制 + 动手练习 + 何时不该用（团队权限、上下文隔离、结果审查流程都要先想好）见 **[Stage 5.5](../../stages/05-gemini-skills-ecosystem.zh-Hans.md#55--subagentsantigravity-cli-原生多-agent-机制)**——在 A2 阶段先知道有这层，不需要学细节。
 
 ### 动手练习 CLI-8：Portable prompt
 写一个 prompt 给 Antigravity CLI 跑成功了。**换到 Codex / OpenCode / Gemini CLI 跑同一个 prompt**——什么地方需要改？通常会发现：
@@ -80,7 +80,7 @@ official — Antigravity CLI memory / GEMINI.md 编写的官方说明，含 best
 ★ 178k+ — 不只是 skill collection，也是 production GEMINI.md 范本。看 `.claude/` whole directory structure。
 
 #### [mattpocock/skills](https://github.com/mattpocock/skills) ⭐⭐⭐⭐
-工程师日常用的 skill 库。`.claude/` structure 是好参考。**更多 skill 范例见 [Stage 5.3 — Skills](../../stages/05-gemini-skills-ecosystem.zh-Hans.md#53--skillsclaude-code-的行为层-claude-code-生态最关键的一层)。**
+工程师日常用的 skill 库。`.claude/` structure 是好参考。**更多 skill 范例见 [Stage 5.3 — Skills](../../stages/05-gemini-skills-ecosystem.zh-Hans.md#53--skillsantigravity-cli-的行为层)。**
 
 ---
 
