@@ -258,7 +258,7 @@ Antigravity CLI 的「行為包」。一個 Skill = 一個資料夾含 `SKILL.md
 
 **觸發機制**（很多人不知道、很關鍵）：Antigravity CLI 每次處理你訊息**前**、會掃所有可用 skill 的 **frontmatter `description` 欄位**——匹配當下情境就把對應 SKILL.md 自動載入。**所以 description 寫得好不好直接決定 skill 會不會被觸發**。寫法：以「Use when ...」開頭最有效。
 
-📍 詳細：[Stage 5.3](../stages/05-gemini-skills-ecosystem.md#53--skillsclaude-code-的行為層-claude-code-生態最關鍵的一層)
+📍 詳細：[Stage 5.3](../stages/05-gemini-skills-ecosystem.md#53--skillsantigravity-cli-的行為層-antigravity-cli-生態最關鍵的一層)
 
 ### Plugin / Marketplace
 
@@ -294,7 +294,7 @@ Antigravity CLI 內以 `/` 開頭的指令（`/help`、`/compact`、`/plan` 等�
 
 主 Antigravity CLI session 之外，spawn 出來跑特定任務的 agent。有自己的 context window。例如「給我一個 code-reviewer subagent 看看 diff」。
 
-寫法：在 `.claude/agents/<name>.md` 放 frontmatter + system prompt + tool whitelist。主 session 用 Task tool invoke（自動 parallel / sequential）。**跟 framework-based multi-agent 對照**：subagent 不需要裝 LangGraph / CrewAI 等 framework、直接寫 markdown 即可；但綁 Antigravity CLI runtime。完整教學見 [Stage 5.5](../stages/05-gemini-skills-ecosystem.md#55--subagentsclaude-code-原生-multi-agent-機制-2025-新功能)；**15 個複製貼上即用的 dispatch recipe** → [`subagent-cookbook.md`](./subagent-cookbook.md)；**自己寫 / 組合 / debug 進階主題** → [`subagent-advanced.md`](./subagent-advanced.md)。
+寫法：在 `.claude/agents/<name>.md` 放 frontmatter + system prompt + tool whitelist。主 session 用 Task tool invoke（自動 parallel / sequential）。**跟 framework-based multi-agent 對照**：subagent 不需要裝 LangGraph / CrewAI 等 framework、直接寫 markdown 即可；但綁 Antigravity CLI runtime。完整教學見 [Stage 5.5](../stages/05-gemini-skills-ecosystem.md#55--subagentsantigravity-cli-原生-multi-agent-機制-2025-新功能)；**15 個複製貼上即用的 dispatch recipe** → [`subagent-cookbook.md`](./subagent-cookbook.md)；**自己寫 / 組合 / debug 進階主題** → [`subagent-advanced.md`](./subagent-advanced.md)。
 
 ---
 
@@ -380,7 +380,7 @@ LLM 「自信地說錯」——把不存在的 API 編出來、把錯的數字�
 - **Harness**（本詞）規範 **runtime**：怎麼跑、怎麼 recovery、怎麼觀測
 
 📍 **學科級概念**（**8 個核心元件** / prompt→context→harness 三層工程分工 / framework vs harness）：[Stage 7 Harness Engineering](../stages/07-multi-agent-production.md#-harness-engineering--production-agent-runtime-的工程設計--本-stage-核心概念)
-📍 **Reference implementation case study**（讀 Antigravity CLI source）：[Stage 5 5.6](../stages/05-gemini-skills-ecosystem.md#56--claude-code-source-解剖reference-harness-implementation-track-b-必看)
+📍 **Reference implementation case study**（讀 Antigravity CLI source）：[Stage 5 5.6](../stages/05-gemini-skills-ecosystem.md#56--antigravity-cli-source-解剖reference-harness-implementation-track-b-必看)
 📍 延伸：[`anthropics/claude-agent-sdk-python`](https://github.com/anthropics/claude-agent-sdk-python)、[`ai-boost/awesome-harness-engineering`](https://github.com/ai-boost/awesome-harness-engineering)、[`ZhangHanDong/harness-engineering-from-cc-to-ai-coding`](https://github.com/ZhangHanDong/harness-engineering-from-cc-to-ai-coding)
 
 ---
@@ -427,6 +427,6 @@ Google 寫的「用戶空間 kernel」、攔截 syscall 自己模擬、**不用 
 
 ## 找不到的詞？
 
-- 看 [Stage 5.2 — MCP](../stages/05-gemini-skills-ecosystem.md#52--mcpmodel-context-protocol-基礎) / [5.3 — Skills](../stages/05-gemini-skills-ecosystem.md#53--skillsclaude-code-的行為層-claude-code-生態最關鍵的一層) / [5.4 — Plugins](../stages/05-gemini-skills-ecosystem.md#54--plugins-與-marketplaces) 的內文
+- 看 [Stage 5.2 — MCP](../stages/05-gemini-skills-ecosystem.md#52--mcpmodel-context-protocol-基礎) / [5.3 — Skills](../stages/05-gemini-skills-ecosystem.md#53--skillsantigravity-cli-的行為層-antigravity-cli-生態最關鍵的一層) / [5.4 — Plugins](../stages/05-gemini-skills-ecosystem.md#54--plugins-與-marketplaces) 的內文
 - 看 [Stage 1](../stages/01-llm-basics.md) / [Stage 6](../stages/06-memory-rag.md) / [Stage 7](../stages/07-multi-agent-production.md) / [Stage 8](../stages/08-agent-interfaces.md) 的延伸閱讀清單
 - 找不到的詞 → 開 issue 或直接 PR 加進這份小辭典

@@ -11,7 +11,7 @@
 > - **本章一定会用**：MCP（让 CLI 接外部数据 / 工具）、CI（每次 push 自动跑检查）
 > - **延伸阅读名词**：observability（追踪 CLI 行为）、eval（量化 CLI 质量）、prompt caching（重复 context 省钱）、cost tracking（token 花费记录）
 >
-> 完整定义见 [`resources/glossary.zh-Hans.md` 5 + 6](../../resources/glossary.zh-Hans.md#5-claude-code-生态)。
+> 完整定义见 [`resources/glossary.zh-Hans.md` 5 + 6](../../resources/glossary.zh-Hans.md#5-antigravity-cli-生态)。
 
 CLI 跑得顺了之后，下一步：**把 CLI 接到你的真实团队流程**。这节达成 3 件事：
 
@@ -30,7 +30,7 @@ CLI 跑得顺了之后，下一步：**把 CLI 接到你的真实团队流程**�
 
 ## 📚 必修阅读
 
-1. [**Stage 5.2 — MCP（Model Context Protocol）**](../../stages/05-gemini-skills-ecosystem.zh-Hans.md#52--mcpmodel-context-protocol-基础) — MCP 概念跟基础
+1. [**Stage 5.2 — MCP（Model Context Protocol）**](../../stages/05-gemini-skills-ecosystem.zh-Hans.md#52--mcpmodel-context-protocol基础) — MCP 概念跟基础
 2. [**Anthropic — Prompt Caching**](https://www.anthropic.com/news/prompt-caching) — 在符合缓存条件时（context 不变、≤ 5 分钟 reuse window 等）可大幅降低重复上下文的成本；实际比例依工作流而异，请以官方文章的条件为准
 3. [**Stage 7 — Observability section**](../../stages/07-multi-agent-production.zh-Hans.md#练习-3observability) — langfuse / Helicone / weave
 4. [**`resources/cli-agents-guide.zh-Hans.md`** “常见坑”](../../resources/cli-agents-guide.zh-Hans.md) — production 用 CLI 最常踩的问题
@@ -113,7 +113,7 @@ Track A 的人**已经在用** [Stage 7.5 的进阶概念](../../stages/07.5-adv
 
 ### 📋 Playbook 4：派遣 subagent 跑独立任务
 
-> 💡 **第一次听到 subagent？** 一句话：**subagent = 主 Claude session spawn 出来的“子 Claude”**，有自己独立的 context，跑完回报结果。**派遣（dispatch）**就是叫 subagent 去做事——像派任务给同事。完整概念 → [Stage 5.5](../../stages/05-gemini-skills-ecosystem.zh-Hans.md#55--subagentsclaude-code-原生-multi-agent-机制-2025-新功能)。
+> 💡 **第一次听到 subagent？** 一句话：**subagent = 主 Claude session spawn 出来的“子 Claude”**，有自己独立的 context，跑完回报结果。**派遣（dispatch）**就是叫 subagent 去做事——像派任务给同事。完整概念 → [Stage 5.5](../../stages/05-gemini-skills-ecosystem.zh-Hans.md#55--subagentsantigravity-cli-原生多-agent-机制)。
 
 - **When**：写了大改动要 commit 前 / 进新 repo 不熟结构 / 想跑 LLM-as-judge 自动评估 / 4 个目标要做同样审查
 - **Do**：调用 Antigravity CLI **内置** subagent（不用自己写任何文件）：
@@ -123,7 +123,7 @@ Track A 的人**已经在用** [Stage 7.5 的进阶概念](../../stages/07.5-adv
   - `general-purpose` — 不确定该用哪个 / 多步骤研究的 fallback
 - **Concepts**：Hierarchical Task Decomposition + Context Isolation · 📊 图见 [concept-cluster](../../resources/diagrams/concept-cluster.zh-Hans.png) Service × 编排 cluster
 - **Read more**：
-  - [Stage 5.5 Subagents](../../stages/05-gemini-skills-ecosystem.zh-Hans.md#55--subagentsclaude-code-原生-multi-agent-机制-2025-新功能)（完整理论 + decision table）
+  - [Stage 5.5 Subagents](../../stages/05-gemini-skills-ecosystem.zh-Hans.md#55--subagentsantigravity-cli-原生多-agent-机制)（完整理论 + decision table）
   - [`resources/subagent-cookbook.zh-Hans.md`](../../resources/subagent-cookbook.zh-Hans.md)（**15 个 recipe**、复制粘贴即可用的 prompt 模板）
 
 ---
@@ -139,7 +139,7 @@ Track A 的人**已经在用** [Stage 7.5 的进阶概念](../../stages/07.5-adv
   |---|---|
   | Anthropic | [How Anthropic teams use Antigravity CLI (PDF)](https://www-cdn.anthropic.com/58284b19e702b49db9302d5b6f135ad8871e7658.pdf) |
   | Anthropic Engineering | [Equipping Agents with Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills) |
-  | 内部 | [Stage 5.5 Subagents](../../stages/05-gemini-skills-ecosystem.zh-Hans.md#55--subagentsclaude-code-原生-multi-agent-机制-2025-新功能) + 动手练习 CLI-10 |
+  | 内部 | [Stage 5.5 Subagents](../../stages/05-gemini-skills-ecosystem.zh-Hans.md#55--subagentsantigravity-cli-原生多-agent-机制) + 动手练习 CLI-10 |
 
 ### 📋 Playbook 6：控制成本
 
@@ -179,7 +179,7 @@ Track A 的人**已经在用** [Stage 7.5 的进阶概念](../../stages/07.5-adv
 
 #### [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) ⭐⭐⭐⭐⭐
 ★ 85k+ — 官方 reference servers。filesystem、github、sqlite、git、time、fetch、memory、sequential-thinking。
-> 详见 [Stage 5.2](../../stages/05-gemini-skills-ecosystem.zh-Hans.md#52--mcpmodel-context-protocol-基础)。
+> 详见 [Stage 5.2](../../stages/05-gemini-skills-ecosystem.zh-Hans.md#52--mcpmodel-context-protocol基础)。
 
 #### [wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers)
 社群 MCP server catalog。150+ 个依分类整理。

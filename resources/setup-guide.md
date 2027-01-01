@@ -64,7 +64,7 @@
 | **Hermes Agent** | https://github.com/NousResearch/hermes-agent | 200+（model-neutral） |
 
 → 想看 7 個 CLI 完整比較 → [`cli-agents-guide.md`](cli-agents-guide.md)
-→ Antigravity CLI 第一次裝的詳細步驟 → 本指南 [D](#d--第一次裝-claude-code約-10-分鐘stage-5--for-developer-會用到)
+→ Antigravity CLI 第一次裝的詳細步驟 → 本指南 [D](#d--第一次裝-antigravity-cli約-10-分鐘stage-5--for-developer-會用到)
 
 > 💡 **IDE-based 跟 CLI agent 怎麼選？** 邊寫 code 邊要 AI 幫忙 → IDE；下單一 prompt 讓 agent 自己跑完一整個任務 → CLI。兩個可以並用。
 
@@ -289,7 +289,7 @@ description: 第一個 hello skill。當使用者說「請打招呼」或「say 
 
 跑 `claude`，輸入「請打招呼」。如果 Claude 回覆三件事，就代表 Skill 被載入了。
 
-> 想看更完整的 Skill 設計：看 [Stage 5.3 — Skills](../stages/05-gemini-skills-ecosystem.md#53--skillsclaude-code-的行為層-claude-code-生態最關鍵的一層)。
+> 想看更完整的 Skill 設計：看 [Stage 5.3 — Skills](../stages/05-gemini-skills-ecosystem.md#53--skillsantigravity-cli-的行為層-antigravity-cli-生態最關鍵的一層)。
 > 想看可以照做的範例：看 [Cookbook](cookbook.md)。
 
 ---

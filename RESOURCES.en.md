@@ -15,7 +15,7 @@ This file collects: term definitions, daily-tool MCP/Skill highlights, topic-bas
 The README and stages reference these three Antigravity CLI ecosystem terms a lot. Quick definitions:
 
 - **MCP (Model Context Protocol)** — Anthropic's open protocol that lets any LLM host (Antigravity CLI, other IDEs, your own agent) talk to any external tool server (filesystem, DB, API, your service) through one interface. Think "USB for LLMs". See [Stage 5.2](stages/05-gemini-skills-ecosystem.en.md#52--mcp-model-context-protocol--foundation).
-- **Skills** — Antigravity CLI's "behavior bundles". A Skill is a `SKILL.md` describing "in what context, do what, can call which MCP tools". Antigravity CLI auto-discovers them. See [Stage 5.3](stages/05-gemini-skills-ecosystem.en.md#53--skills-claude-codes-behavior-layer--the-most-critical-layer-of-the-claude-code-ecosystem).
+- **Skills** — Antigravity CLI's "behavior bundles". A Skill is a `SKILL.md` describing "in what context, do what, can call which MCP tools". Antigravity CLI auto-discovers them. See [Stage 5.3](stages/05-gemini-skills-ecosystem.en.md#53--skills-antigravity-clis-behavior-layer--the-most-critical-layer-of-the-antigravity-cli-ecosystem).
 - **Plugins / Marketplaces** — package Skills, slash commands, hooks, and MCP configs into a distribution unit installable by your team or community. A marketplace is a catalog of plugins. See [Stage 5.4](stages/05-gemini-skills-ecosystem.en.md#54--plugins--marketplaces).
 
 Hands-on exercises live in [Stage 5](stages/05-gemini-skills-ecosystem.en.md), with Track A's [A3](tracks/cli/A3-cli-production.en.md) covering production integration.

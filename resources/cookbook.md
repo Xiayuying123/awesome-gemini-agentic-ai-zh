@@ -136,7 +136,7 @@ When the user wants Python imports cleaned up:
 
 ### 進一步
 
-- 看 [Stage 5.3](../stages/05-gemini-skills-ecosystem.md#53--skillsclaude-code-的行為層-claude-code-生態最關鍵的一層) 的 Skill anatomy 詳解
+- 看 [Stage 5.3](../stages/05-gemini-skills-ecosystem.md#53--skillsantigravity-cli-的行為層-antigravity-cli-生態最關鍵的一層) 的 Skill anatomy 詳解
 - 看 [`anthropics/skills`](https://github.com/anthropics/skills) 官方 skill 範本（docx / xlsx / pptx 等）的寫法
 - 多個 skill 打包成 plugin → [Stage 5.4](../stages/05-gemini-skills-ecosystem.md#54--plugins-與-marketplaces)
 

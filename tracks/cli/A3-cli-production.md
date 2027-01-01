@@ -11,7 +11,7 @@
 > - **本章一定會用**：MCP（讓 CLI 接外部資料 / 工具）、CI（每次 push 自動跑檢查）
 > - **延伸閱讀名詞**：observability（追蹤 CLI 行為）、eval（量化 CLI 品質）、prompt caching（重複 context 省錢）、cost tracking（token 花費紀錄）
 >
-> 完整定義見 [`resources/glossary.md` 5 + 6](../../resources/glossary.md#5-claude-code-生態)。
+> 完整定義見 [`resources/glossary.md` 5 + 6](../../resources/glossary.md#5-antigravity-cli-生態)。
 
 CLI 跑得順了之後、下一步：**把 CLI 接到你的真實團隊流程**。這節達成 3 件事：
 
@@ -123,7 +123,7 @@ Track A 的人**已經在用** [Stage 7.5 的進階概念](../../stages/07.5-adv
 
 ### 📋 Playbook 4：派遣 subagent 跑獨立任務
 
-> 💡 **第一次聽到 subagent？** 一句話：**subagent = 主 Claude session spawn 出來的「子 Claude」**、有自己獨立的 context、跑完回報結果。**派遣（dispatch）**就是叫 subagent 去做事——像派任務給同事。完整概念 → [Stage 5.5](../../stages/05-gemini-skills-ecosystem.md#55--subagentsclaude-code-原生-multi-agent-機制-2025-新功能)。
+> 💡 **第一次聽到 subagent？** 一句話：**subagent = 主 Claude session spawn 出來的「子 Claude」**、有自己獨立的 context、跑完回報結果。**派遣（dispatch）**就是叫 subagent 去做事——像派任務給同事。完整概念 → [Stage 5.5](../../stages/05-gemini-skills-ecosystem.md#55--subagentsantigravity-cli-原生-multi-agent-機制-2025-新功能)。
 
 - **When**：寫了大改動要 commit 前 / 進新 repo 不熟結構 / 想跑 LLM-as-judge 自動評估 / 4 個目標要做同樣審查
 - **Do**：呼叫 Antigravity CLI **內建** subagent（不用自己寫任何檔案）：
@@ -133,7 +133,7 @@ Track A 的人**已經在用** [Stage 7.5 的進階概念](../../stages/07.5-adv
   - `general-purpose` — 不確定該用哪個 / 多步驟研究的 fallback
 - **Concepts**：Hierarchical Task Decomposition + Context Isolation · 📊 圖見 [concept-cluster](../../resources/diagrams/concept-cluster.png) Service × 編排 cluster
 - **Read more**：
-  - [Stage 5.5 Subagents](../../stages/05-gemini-skills-ecosystem.md#55--subagentsclaude-code-原生-multi-agent-機制-2025-新功能)（完整理論 + decision table）
+  - [Stage 5.5 Subagents](../../stages/05-gemini-skills-ecosystem.md#55--subagentsantigravity-cli-原生-multi-agent-機制-2025-新功能)（完整理論 + decision table）
   - [`resources/subagent-cookbook.md`](../../resources/subagent-cookbook.md)（**15 個 recipe**、複製貼上即可用的 prompt 範本）
 
 ---
@@ -149,7 +149,7 @@ Track A 的人**已經在用** [Stage 7.5 的進階概念](../../stages/07.5-adv
   |---|---|
   | Anthropic | [How Anthropic teams use Antigravity CLI (PDF)](https://www-cdn.anthropic.com/58284b19e702b49db9302d5b6f135ad8871e7658.pdf) |
   | Anthropic Engineering | [Equipping Agents with Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills) |
-  | 內部 | [Stage 5.5 Subagents](../../stages/05-gemini-skills-ecosystem.md#55--subagentsclaude-code-原生-multi-agent-機制-2025-新功能) + 動手練習 CLI-10 |
+  | 內部 | [Stage 5.5 Subagents](../../stages/05-gemini-skills-ecosystem.md#55--subagentsantigravity-cli-原生-multi-agent-機制-2025-新功能) + 動手練習 CLI-10 |
 
 ### 📋 Playbook 6：控制成本
 

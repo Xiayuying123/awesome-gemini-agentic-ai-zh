@@ -289,7 +289,7 @@ description: 第一个 hello skill。当用户说“请打招呼”或“say hi�
 
 跑 `claude`，输入“请打招呼”。如果 Claude 回复三件事，就代表 Skill 被加载了。
 
-> 想看更完整的 Skill 设计：看 [Stage 5.3 — Skills](../stages/05-gemini-skills-ecosystem.zh-Hans.md#53--skillsclaude-code-的行为层-claude-code-生态最关键的一层)。
+> 想看更完整的 Skill 设计：看 [Stage 5.3 — Skills](../stages/05-gemini-skills-ecosystem.zh-Hans.md#53--skillsantigravity-cli-的行为层)。
 > 想看可以照做的示例：看 [Cookbook](cookbook.zh-Hans.md)。
 
 ---

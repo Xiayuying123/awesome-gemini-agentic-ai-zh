@@ -11,7 +11,7 @@
 > - **Required here**: MCP (connect CLI to external data / tools), CI (run checks automatically on every push)
 > - **Further-reading terms**: observability (trace CLI behavior), eval (measure CLI quality), prompt caching (reduce repeated-context cost), cost tracking (record token spend)
 >
-> Full definitions: [`resources/glossary.en.md` 5 + 6](../../resources/glossary.en.md#5-claude-code-ecosystem)
+> Full definitions: [`resources/glossary.en.md` 5 + 6](../../resources/glossary.en.md#5-antigravity-cli-ecosystem)
 
 After your CLI runs smoothly, the next step is to **wire the CLI into your real team workflow**. This stop does 3 things:
 
@@ -113,7 +113,7 @@ Track A users are **already using** [Stage 7.5 advanced concepts](../../stages/0
 
 ### 📋 Playbook 4: Dispatching subagents for independent tasks
 
-> 💡 **First time hearing about subagents?** In one sentence: **a subagent is a “child Claude” spawned from the main Claude session**. It has its own isolated context and reports back when done. **Dispatch** means asking the subagent to do work, like assigning a task to a teammate. Full concept → [Stage 5.5](../../stages/05-gemini-skills-ecosystem.en.md#55--subagents-claude-codes-native-multi-agent-mechanism--2025-new-feature).
+> 💡 **First time hearing about subagents?** In one sentence: **a subagent is a “child Claude” spawned from the main Claude session**. It has its own isolated context and reports back when done. **Dispatch** means asking the subagent to do work, like assigning a task to a teammate. Full concept → [Stage 5.5](../../stages/05-gemini-skills-ecosystem.en.md#55--subagents-antigravity-clis-native-multi-agent-mechanism--2025-new-feature).
 
 - **When**: before committing a large change / entering an unfamiliar repo / running an LLM-as-judge auto-eval / applying the same review to 4 targets
 - **Do**: invoke Antigravity CLI **built-in** subagents (no custom file required):
@@ -123,7 +123,7 @@ Track A users are **already using** [Stage 7.5 advanced concepts](../../stages/0
   - `general-purpose` — fallback when you are unsure which one to use, or for multi-step research
 - **Concepts**: Hierarchical Task Decomposition + Context Isolation · 📊 See [concept-cluster](../../resources/diagrams/concept-cluster.en.png), Service × orchestration cluster
 - **Read more**:
-  - [Stage 5.5 Subagents](../../stages/05-gemini-skills-ecosystem.en.md#55--subagents-claude-codes-native-multi-agent-mechanism--2025-new-feature) (full theory + decision table)
+  - [Stage 5.5 Subagents](../../stages/05-gemini-skills-ecosystem.en.md#55--subagents-antigravity-clis-native-multi-agent-mechanism--2025-new-feature) (full theory + decision table)
   - [`resources/subagent-cookbook.en.md`](../../resources/subagent-cookbook.en.md) (**15 recipes** with copy-paste prompt templates)
 
 ---
@@ -139,7 +139,7 @@ Track A users are **already using** [Stage 7.5 advanced concepts](../../stages/0
   |---|---|
   | Anthropic | [How Anthropic teams use Antigravity CLI (PDF)](https://www-cdn.anthropic.com/58284b19e702b49db9302d5b6f135ad8871e7658.pdf) |
   | Anthropic Engineering | [Equipping Agents with Skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills) |
-  | Internal | [Stage 5.5 Subagents](../../stages/05-gemini-skills-ecosystem.en.md#55--subagents-claude-codes-native-multi-agent-mechanism--2025-new-feature) + Exercise CLI-10 |
+  | Internal | [Stage 5.5 Subagents](../../stages/05-gemini-skills-ecosystem.en.md#55--subagents-antigravity-clis-native-multi-agent-mechanism--2025-new-feature) + Exercise CLI-10 |
 
 ### 📋 Playbook 6: Controlling cost
 

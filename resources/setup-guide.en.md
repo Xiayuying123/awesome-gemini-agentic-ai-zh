@@ -64,7 +64,7 @@ Agents that live in your terminal — you give one prompt (e.g. "refactor this m
 | **Hermes Agent** | https://github.com/NousResearch/hermes-agent | 200+ (model-neutral) |
 
 → Full 7-CLI comparison → [`cli-agents-guide.en.md`](cli-agents-guide.en.md)
-→ Detailed Antigravity CLI first install → [D](#d--install-claude-code-for-the-first-time-about-10-minutes-needed-for-stage-5--for-developer) below
+→ Detailed Antigravity CLI first install → [D](#d--install-antigravity-cli-for-the-first-time-about-10-minutes-needed-for-stage-5--for-developer) below
 
 > 💡 **IDE vs CLI — how to pick?** Want AI alongside you while you code → IDE. Want to give one prompt and let the agent run a multi-step task → CLI. Many people use both.
 
@@ -289,7 +289,7 @@ When the user asks you to greet them, return three things:
 
 Run `claude`, then type `say hi`. If Claude returns the three items, the Skill loaded.
 
-> For deeper Skill design, see [Stage 5.3 — Skills](../stages/05-gemini-skills-ecosystem.en.md#53--skills-claude-codes-behavior-layer--the-most-critical-layer-of-the-claude-code-ecosystem).
+> For deeper Skill design, see [Stage 5.3 — Skills](../stages/05-gemini-skills-ecosystem.en.md#53--skills-antigravity-clis-behavior-layer--the-most-critical-layer-of-the-antigravity-cli-ecosystem).
 > For copy-and-run examples, see the [Cookbook](cookbook.en.md).
 
 ---

@@ -346,7 +346,7 @@ description: 摘要 arXiv 论文。当用户贴 arXiv URL、提到论文 ID（�
 
 **学到什么**：project skill 跟 plugin marketplace skill 的差别（这个是 project-level、进到 repo 就生效；plugin 是另一个层级的安装）、`description` 是触发机制（不是 magic 的 trigger_phrases 字段）、references/ 怎么支持更长的 example。
 
-**进阶**：如果想把这个 skill 包成可分享的 plugin（让别人也能装在自己的 Antigravity CLI），参考 [Stage 5.4 Plugins & Marketplaces](../stages/05-gemini-skills-ecosystem.zh-Hans.md#54--plugins-与-marketplaces)。本 walkthrough 不展开 plugin 打包流程。
+**进阶**：如果想把这个 skill 包成可分享的 plugin（让别人也能装在自己的 Antigravity CLI），参考 [Stage 5.4 Plugins & Marketplaces](../stages/05-gemini-skills-ecosystem.zh-Hans.md#54--plugins-与打包分发)。本 walkthrough 不展开 plugin 打包流程。
 
 ---
 

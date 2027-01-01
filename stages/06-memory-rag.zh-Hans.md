@@ -464,7 +464,7 @@ RAG 解决的是“从**外部知识库**检索相关片段”——但 agent �
 | **Working memory** | 当前任务上下文 | LLM context window 本身 |
 | **Episodic memory** | 过去任务的具体经验 | Reflexion 记录、过往 trajectories |
 | **Semantic memory** | 抽象事实 / 知识 | RAG 知识库、用户画像、偏好 |
-| **Procedural memory** | 如何执行动作 / 技能 | tool definitions、[Skills（Stage 5.3）](05-gemini-skills-ecosystem.md#53--skillsclaude-code-的行為層-claude-code-生態最關鍵的一層) |
+| **Procedural memory** | 如何执行动作 / 技能 | tool definitions、[Skills（Stage 5.3）](05-gemini-skills-ecosystem.md#53--skillsantigravity-cli-的行為層-antigravity-cli-生態最關鍵的一層) |
 
 → **为什么有用**：上面 3 个 pattern（buffer / summary / vector）主要覆盖 working + episodic memory。Production agent 往往需要兼顾全部 4 层。CoALA 可以当作检查表，帮你看出 agent 缺了哪一层。
 
@@ -600,7 +600,7 @@ print(chunks[0])
 > 💡 **与 Stage 3 反思 的分工**:
 > - 想理解“反思循环如何工作、单次如何运行” → Stage 3 反思。
 > - 想理解“反思如何跨 session 累积，agent 如何从过往学习经验” → 本节。
-> - 想看 production agent 内部如何使用反思（例如 Cursor / Antigravity CLI）→ [Stage 5 5.6 Harness Internals](05-gemini-skills-ecosystem.md#56--claude-code-source-解剖reference-harness-implementation-track-b-必看)。
+> - 想看 production agent 内部如何使用反思（例如 Cursor / Antigravity CLI）→ [Stage 5 5.6 Harness Internals](05-gemini-skills-ecosystem.md#56--antigravity-cli-source-解剖reference-harness-implementation-track-b-必看)。
 
 ## 🤔 进阶 Reasoning / Reflection — 2024-2026 年思潮 ⭐ 覆盖两种路径
 
